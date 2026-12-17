@@ -1,5 +1,15 @@
 # EnemyScout updates
 
+## 0.0.0.4 - Public Beta 4
+
+- Beta 4 adds a Target / Teleport dropdown in compact mode with unlocked aetherytes grouped by region. Diagnostic commands are now available only in Dev Tools.
+- Search by aetheryte, zone or region. Select a destination to teleport.
+- Regular installs keep /enemyscout and /esct. The developer build also includes the EnemyScout icon.
+
+**SHA-256** for EnemyScout-0.0.0.4.zip
+
+2441D3235614CC9B38B073BA437E28740841FA021725ED3B86C6E2795AB3EEA1
+
 ## 0.0.0.3 - Public Beta 3
 
 - Beta 3 automatically switches between Missing Aggro and Full Aggro for tanks in compact mode during combat. Other jobs keep the normal list.

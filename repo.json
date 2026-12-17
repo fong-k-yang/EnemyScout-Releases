@@ -3,7 +3,7 @@
     "Author": "Grunt",
     "Name": "EnemyScout",
     "InternalName": "EnemyScout",
-    "AssemblyVersion": "0.0.0.3",
+    "AssemblyVersion": "0.0.0.4",
     "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fong-k-yang/EnemyScout-Releases",
@@ -22,11 +22,11 @@
     "LoadPriority": 0,
     "Punchline": "Find, approach, and select nearby enemies.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
-    "LastUpdate": 1797534692,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.4.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.4.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.4.zip",
+    "LastUpdate": 1797541018,
     "DownloadCount": 0,
-    "Changelog": "Beta 3 automatically switches between Missing Aggro and Full Aggro for tanks in compact mode during combat. Other jobs keep the normal list."
+    "Changelog": "Beta 4 adds a Target / Teleport dropdown in compact mode with unlocked aetherytes grouped by region. Diagnostic commands are now available only in Dev Tools."
   }
 ]
