@@ -1,5 +1,14 @@
 # EnemyScout updates
 
+## 0.0.0.6 - Public Beta 6
+
+- Beta 6 aligns the outlines on Sort and Distance in compact mode. The new Required Addons tab shows addon status and a Download button for missing addons.
+- Download opens the Dalamud installer for vnavmesh or optional Lifestream. Confirm installation in Dalamud.
+
+**SHA-256** for EnemyScout-0.0.0.6.zip
+
+8B5FC38F0B323BC2946228B85FF8B6D41352F80216E827D8B29462917C74F2FE
+
 ## 0.0.0.5 - Public Beta 5
 
 - Beta 5 fixes the missing installer icon after installation by including the EnemyScout icon URL in the packaged manifest.

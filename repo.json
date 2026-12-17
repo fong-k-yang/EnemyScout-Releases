@@ -3,7 +3,7 @@
     "Author": "Grunt",
     "Name": "EnemyScout",
     "InternalName": "EnemyScout",
-    "AssemblyVersion": "0.0.0.5",
+    "AssemblyVersion": "0.0.0.6",
     "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fong-k-yang/EnemyScout-Releases",
@@ -22,11 +22,11 @@
     "LoadPriority": 0,
     "Punchline": "Find, approach, and select nearby enemies.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.5.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.5.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.5.zip",
-    "LastUpdate": 1797542252,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.6.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.6.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.6.zip",
+    "LastUpdate": 1797546515,
     "DownloadCount": 0,
-    "Changelog": "Beta 5 fixes the missing installer icon after installation by including the EnemyScout icon URL in the packaged manifest."
+    "Changelog": "Beta 6 aligns the outlines on Sort and Distance in compact mode. The new Required Addons tab shows addon status and a Download button for missing addons."
   }
 ]
