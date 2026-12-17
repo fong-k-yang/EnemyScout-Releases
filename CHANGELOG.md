@@ -1,5 +1,13 @@
 # EnemyScout updates
 
+## 0.0.0.5 - Public Beta 5
+
+- Beta 5 fixes the missing installer icon after installation by including the EnemyScout icon URL in the packaged manifest.
+
+**SHA-256** for EnemyScout-0.0.0.5.zip
+
+D178A7AC0BF6FCB5E718C716F17A419621947DD598D11383C740D354678F17FC
+
 ## 0.0.0.4 - Public Beta 4
 
 - Beta 4 adds a Target / Teleport dropdown in compact mode with unlocked aetherytes grouped by region. Diagnostic commands are now available only in Dev Tools.
