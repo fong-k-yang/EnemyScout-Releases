@@ -1,5 +1,14 @@
 # EnemyScout updates
 
+## 0.0.0.3 - Public Beta 3
+
+- Beta 3 automatically switches between Missing Aggro and Full Aggro for tanks in compact mode during combat. Other jobs keep the normal list.
+- The tank view includes detected enemies targeting party members and ignores search, hunt rank and distance filters during combat. Normal filters return after combat. Full mode is unchanged.
+
+**SHA-256** for EnemyScout-0.0.0.3.zip
+
+0DB3C90B539EDD831609CFA8D6EB899F4A95B9DF8AA5EAB1DC0B43B366F0EBB5
+
 ## 0.0.0.2 · Public Beta 2
 
 - Added the Updates tab in full mode with links to the changelog, public comments and bug reports.

@@ -3,7 +3,7 @@
     "Author": "Grunt",
     "Name": "EnemyScout",
     "InternalName": "EnemyScout",
-    "AssemblyVersion": "0.0.0.2",
+    "AssemblyVersion": "0.0.0.3",
     "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fong-k-yang/EnemyScout-Releases",
@@ -22,11 +22,11 @@
     "LoadPriority": 0,
     "Punchline": "Find, approach, and select nearby enemies.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.2.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.2.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.2.zip",
-    "LastUpdate": 1797484134,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.3.zip",
+    "LastUpdate": 1797534692,
     "DownloadCount": 0,
-    "Changelog": "Beta 2 adds an Updates tab with a changelog, comments and bug reports. Earlier crashes involving casts and Occult Crescent levels are under test."
+    "Changelog": "Beta 3 automatically switches between Missing Aggro and Full Aggro for tanks in compact mode during combat. Other jobs keep the normal list."
   }
 ]
