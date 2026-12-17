@@ -7,6 +7,7 @@
     "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fong-k-yang/EnemyScout-Releases",
+    "IconUrl": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/icon.png",
     "Tags": [
       "enemy",
       "targeting",
