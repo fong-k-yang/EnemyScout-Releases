@@ -1,5 +1,14 @@
 # EnemyScout updates
 
+## 0.0.0.7 - Public Beta 7
+
+- Beta 7 addresses a crash during tank aggro tracking. Compact mode now uses party and enemy IDs captured during the live scan.
+- Automatic switching between Missing Aggro and Full Aggro remains enabled for tanks in combat.
+
+**SHA-256** for EnemyScout-0.0.0.7.zip
+
+9039B48A4F54B8A54A1D6388872837846DF196A7F5B81E3333D35A9D8CD0F22E
+
 ## 0.0.0.6 - Public Beta 6
 
 - Beta 6 aligns the outlines on Sort and Distance in compact mode. The new Required Addons tab shows addon status and a Download button for missing addons.
