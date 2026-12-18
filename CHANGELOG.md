@@ -1,5 +1,15 @@
 # EnemyScout updates
 
+## 0.0.0.8 - Public Beta 8
+
+- Beta 8 adds optional crash previews and private reporting under Settings > Diagnostics. Both are off by default.
+- On restart, EnemyScout checks new Dalamud crash logs for EnemyScout stack frames. A match does not establish the cause.
+- Sharing sends the plugin version, UTC hour, zone and job IDs, view, combat state, exception category and recognized methods through Cloudflare to private GitHub issues. Cloudflare sees the connection IP. Reports exclude names and raw logs.
+
+**SHA-256** for EnemyScout-0.0.0.8.zip
+
+219497C7AAA6E20A41A2EB0784BE136DD22C1560F1B0501F30E5D78BA093A078
+
 ## 0.0.0.7 - Public Beta 7
 
 - Beta 7 addresses a crash during tank aggro tracking. Compact mode now uses party and enemy IDs captured during the live scan.
@@ -61,3 +71,4 @@ F59FDC889F95FC7739CA9461C725BD0267562F7B0ADCEC2E5C8A340D0C9B63E2
 - Changed how EnemyScout reads Occult Crescent levels and compact cast timing after crashes in earlier builds. Stability testing continues.
 
 [Leave feedback or report a problem](https://github.com/fong-k-yang/EnemyScout-Releases/issues)
+
