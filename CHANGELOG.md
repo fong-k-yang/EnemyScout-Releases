@@ -1,5 +1,15 @@
 # EnemyScout updates
 
+## 0.0.0.9 - Public Beta 9
+
+- Beta 9 turns on crash checking and private report sharing by default. Saved preferences are preserved. Disable either under Settings > Diagnostics.
+- On restart, matching EnemyScout crashes can send the UTC hour, version, job and zone IDs, view, combat state, exception category and recognized methods through Cloudflare to private GitHub issues. Cloudflare sees the connection IP. Reports exclude raw logs and names.
+- Turn off Automatically share crash reports to keep previews local. Turning off Check for crashes on startup disables both and clears local reports. Previously sent reports remain private.
+
+**SHA-256** for EnemyScout-0.0.0.9.zip
+
+EB5778D68DD587B47DD89BBBCAED6CD5B4C49FB90DC3D985D8A70F97D6D71406
+
 ## 0.0.0.8 - Public Beta 8
 
 - Beta 8 adds optional crash previews and private reporting under Settings > Diagnostics. Both are off by default.
@@ -71,4 +81,5 @@ F59FDC889F95FC7739CA9461C725BD0267562F7B0ADCEC2E5C8A340D0C9B63E2
 - Changed how EnemyScout reads Occult Crescent levels and compact cast timing after crashes in earlier builds. Stability testing continues.
 
 [Leave feedback or report a problem](https://github.com/fong-k-yang/EnemyScout-Releases/issues)
+
 

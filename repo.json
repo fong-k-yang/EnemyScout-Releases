@@ -3,8 +3,8 @@
     "Author": "Grunt",
     "Name": "EnemyScout",
     "InternalName": "EnemyScout",
-    "AssemblyVersion": "0.0.0.8",
-    "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing.",
+    "AssemblyVersion": "0.0.0.9",
+    "Description": "Beta build. Detects nearby enemies before combat and displays their name, level, health, and distance. Supports manual target selection, customizable filters, and navigation through vnavmesh without automatically targeting enemies. Earlier builds caused game crashes. Stability testing is ongoing. Crash checking and private sharing default to on. Disable either under Settings > Diagnostics.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/fong-k-yang/EnemyScout-Releases",
     "IconUrl": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/icon.png",
@@ -22,11 +22,11 @@
     "LoadPriority": 0,
     "Punchline": "Find, approach, and select nearby enemies.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.8.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.8.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.8.zip",
-    "LastUpdate": 1797604834,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.9.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.9.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/fong-k-yang/EnemyScout-Releases/main/EnemyScout-0.0.0.9.zip",
+    "LastUpdate": 1797605985,
     "DownloadCount": 0,
-    "Changelog": "Beta 8 adds optional crash previews and private reporting under Settings > Diagnostics. Both are off by default."
+    "Changelog": "Beta 9 turns on crash checking and private report sharing by default. Saved preferences are preserved. Disable either under Settings > Diagnostics."
   }
 ]
